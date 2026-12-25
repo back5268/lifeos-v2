@@ -1,4 +1,4 @@
-# Life OS 2.0
+# Life OSz
 
 _Live your life. Remember your journey._
 
@@ -17,12 +17,12 @@ npm run dev
 
 Mở địa chỉ Vite in ra, thường là [localhost:5173](http://localhost:5173/). Chọn **Ghi nhận hoạt động**, chọn một hoạt động, bấm mốc thời lượng rồi lưu. Muốn ghi cho ngày khác, chuyển sang **Hoạt động** và chọn ngày trước khi thêm.
 
-| Màn hình | Cách dùng | Desktop | Điện thoại |
-| --- | --- | --- | --- |
-| Trang chủ | Chọn kỳ, xem báo cáo hoặc bấm vào một ngày trên lịch | [1440](docs/screens/home-1440.png) | [390](docs/screens/home-390.png) |
-| Hoạt động | Ghi phút, ghim hoạt động, viết nhật ký và thêm tệp | [1440](docs/screens/activities-1440.png) | [390](docs/screens/activities-390.png) |
-| Thu chi | Bấm vào ví hoặc giao dịch để sửa. Tạo ví thứ hai để chuyển tiền | [1440](docs/screens/finance-1440.png) | [390](docs/screens/finance-390.png) |
-| Mục tiêu | Thêm dự định có hoặc không có ngày, bấm thẻ để đổi trạng thái | [1440](docs/screens/goals-1440.png) | [390](docs/screens/goals-390.png) |
+| Màn hình  | Cách dùng                                                       | Desktop                                  | Điện thoại                             |
+| --------- | --------------------------------------------------------------- | ---------------------------------------- | -------------------------------------- |
+| Trang chủ | Chọn kỳ, xem báo cáo hoặc bấm vào một ngày trên lịch            | [1440](docs/screens/home-1440.png)       | [390](docs/screens/home-390.png)       |
+| Hoạt động | Ghi phút, ghim hoạt động, viết nhật ký và thêm tệp              | [1440](docs/screens/activities-1440.png) | [390](docs/screens/activities-390.png) |
+| Thu chi   | Bấm vào ví hoặc giao dịch để sửa. Tạo ví thứ hai để chuyển tiền | [1440](docs/screens/finance-1440.png)    | [390](docs/screens/finance-390.png)    |
+| Mục tiêu  | Thêm dự định có hoặc không có ngày, bấm thẻ để đổi trạng thái   | [1440](docs/screens/goals-1440.png)      | [390](docs/screens/goals-390.png)      |
 
 **Dữ liệu hiện được lưu trên trình duyệt và thiết bị này. Hãy sao lưu định kỳ để tránh mất dữ liệu.** Không có tài khoản hoặc đồng bộ tự động. Phiên ẩn danh có thể mất dữ liệu khi đóng. Trước khi đổi thiết bị, tên miền, trình duyệt hoặc cổng localhost, hãy xuất ZIP qua nút bánh răng.
 
